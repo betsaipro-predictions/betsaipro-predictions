@@ -97,5 +97,6 @@ bet_no,date_utc,match_id,minute,league,teams,market,selection,odds,stake,result,
 2716,2026-11-26 13:12 UTC,9106185090,15-я минута,BLAST SLAM IX: Playoffs,1win vs Team Liquid,Тотал убийств,Меньше 49.5,1.87,3500,выигрыш,3045
 2732,2026-11-27 10:26 UTC,9107297741,15-я минута,BLAST SLAM IX: Playoffs,Team Liquid vs PARIVISION,Тотал убийств,Больше 53.5,1.87,3500,выигрыш,3045
 2747,2026-11-27 16:34 UTC,9107748956,15-я минута,European Pro League Season 41,_PowerRangers vs Team Spirit Academy,Тотал убийств,Больше 51.5,1.89,3500,выигрыш,3115
-2768,2026-11-29 12:24 UTC,9110425693,15-я минута,BLAST SLAM IX: Playoffs,Team Yandex vs 1win,Тотал убийств,Больше 54.5,1.86,3500,ожидание,
-2769,2026-11-29 12:24 UTC,9110425693,15-я минута,BLAST SLAM IX: Playoffs,Team Yandex vs 1win,Тотал убийств,Больше 55.5,1.97,5000,ожидание,
+2768,2026-11-29 12:24 UTC,9110425693,15-я минута,BLAST SLAM IX: Playoffs,Team Yandex vs 1win,Тотал убийств,Больше 54.5,1.86,3500,выигрыш,3010
+2769,2026-11-29 12:24 UTC,9110425693,15-я минута,BLAST SLAM IX: Playoffs,Team Yandex vs 1win,Тотал убийств,Больше 55.5,1.97,5000,выигрыш,4850
+2773,2026-11-29 14:16 UTC,9110595705,15-я минута,BLAST SLAM IX: Playoffs,Team Yandex vs 1win,Тотал убийств,Меньше 44.5,1.93,3500,ожидание,
