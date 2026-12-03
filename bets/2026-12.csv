@@ -9,6 +9,7 @@ bet_no,date_utc,match_id,minute,league,teams,market,selection,odds,stake,result,
 2815,2026-12-02 18:24 UTC,9114793790,15-я минута,DreamLeague Season 30: Group Stage,CyberHero vs Team Liquid,Тотал убийств,Больше 49.5,1.84,3500,проигрыш,-3500
 2818,2026-12-02 18:24 UTC,9114793831,15-я минута,DreamLeague Season 30: Group Stage,Natus Vincere vs Yellow Submarine,Тотал убийств,Больше 43.5,1.75,3500,выигрыш,2625
 2820,2026-12-02 18:55 UTC,9114829277,10-я минута,DreamLeague Season 30: Group Stage,Team Lynx vs PARIVISION,Тотал убийств,Больше 47.5,1.84,3500,выигрыш,2940
-2823,2026-12-02 19:15 UTC,9114865220,10-я минута,DreamLeague Season 30: Group Stage,CyberHero vs Team Liquid,Тотал убийств,Больше 52.5,1.91,3500,ожидание,
-2824,2026-12-02 19:20 UTC,9114865220,15-я минута,DreamLeague Season 30: Group Stage,CyberHero vs Team Liquid,Тотал убийств,Больше 53.5,1.87,3500,ожидание,
-2825,2026-12-02 19:20 UTC,9114865220,15-я минута,DreamLeague Season 30: Group Stage,CyberHero vs Team Liquid,Тотал убийств,Больше 55.5,2.14,1500,ожидание,
+2823,2026-12-02 19:15 UTC,9114865220,10-я минута,DreamLeague Season 30: Group Stage,CyberHero vs Team Liquid,Тотал убийств,Больше 52.5,1.91,3500,выигрыш,3185
+2824,2026-12-02 19:20 UTC,9114865220,15-я минута,DreamLeague Season 30: Group Stage,CyberHero vs Team Liquid,Тотал убийств,Больше 53.5,1.87,3500,выигрыш,3045
+2825,2026-12-02 19:20 UTC,9114865220,15-я минута,DreamLeague Season 30: Group Stage,CyberHero vs Team Liquid,Тотал убийств,Больше 55.5,2.14,1500,выигрыш,1710
+2842,2026-12-03 11:22 UTC,9115862344,10-я минута,DreamLeague Season 30: Group Stage,Xtreme Gaming vs Inner Circle x Insanity,Тотал убийств,Больше 37.5,1.66,3500,ожидание,
