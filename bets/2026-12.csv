@@ -51,3 +51,4 @@ bet_no,date_utc,match_id,minute,league,teams,market,selection,odds,stake,result,
 3040,2026-12-06 20:31 UTC,9124853730,15-я минута,DreamLeague Season 30: Group Stage,Froglings vs Team Resilience,Тотал убийств,Больше 65.5,1.87,5000,проигрыш,-5000
 3045,2026-12-07 11:24 UTC,9125817235,15-я минута,DreamLeague Season 30: Group Stage,Natus Vincere vs Team Liquid,Тотал убийств,Больше 44.5,1.74,3500,выигрыш,2590
 3047,2026-12-07 11:24 UTC,9125817121,15-я минута,DreamLeague Season 30: Group Stage,PlayTime vs DO KONCA,Тотал убийств,Меньше 42.5,1.89,3500,выигрыш,3115
+3049,2026-12-07 12:15 UTC,9125882009,15-я минута,DreamLeague Season 30: Group Stage,DO KONCA vs PlayTime,Тотал убийств,Больше 46.5,2.07,3500,ожидание,
