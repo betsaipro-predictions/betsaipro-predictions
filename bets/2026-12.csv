@@ -63,5 +63,5 @@ bet_no,date_utc,match_id,minute,league,teams,market,selection,odds,stake,result,
 3113,2026-12-09 11:22 UTC,9129898322,10-я минута,DreamLeague Season 30: Playoffs,Xtreme Gaming vs 1win,Тотал убийств,Больше 54.5,1.91,3500,проигрыш,-3500
 3114,2026-12-09 11:28 UTC,9129898322,15-я минута,DreamLeague Season 30: Playoffs,Xtreme Gaming vs 1win,Тотал убийств,Больше 49.5,1.85,3500,проигрыш,-3500
 3115,2026-12-09 11:28 UTC,9129898322,15-я минута,DreamLeague Season 30: Playoffs,Xtreme Gaming vs 1win,Тотал убийств,Больше 51.5,2.04,1500,проигрыш,-1500
-3118,2026-12-09 12:25 UTC,9129991147,10-я минута,DreamLeague Season 30: Playoffs,Xtreme Gaming vs 1win,Тотал убийств,Больше 42.5,1.78,3500,ожидание,
-3119,2026-12-09 12:29 UTC,9129991147,15-я минута,DreamLeague Season 30: Playoffs,Xtreme Gaming vs 1win,Тотал убийств,Меньше 48.5,1.87,3500,ожидание,
+3118,2026-12-09 12:25 UTC,9129991147,10-я минута,DreamLeague Season 30: Playoffs,Xtreme Gaming vs 1win,Тотал убийств,Больше 42.5,1.78,3500,проигрыш,-3500
+3119,2026-12-09 12:29 UTC,9129991147,15-я минута,DreamLeague Season 30: Playoffs,Xtreme Gaming vs 1win,Тотал убийств,Меньше 48.5,1.87,3500,выигрыш,3045
