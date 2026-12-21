@@ -87,5 +87,6 @@ bet_no,date_utc,match_id,minute,league,teams,market,selection,odds,stake,result,
 3299,2026-12-20 17:36 UTC,9157717565,15-я минута,CIS Battle 5: Group Stage,Zero Tenacity vs 4Pirate,Тотал убийств,Больше 44.5,1.86,3500,проигрыш,-3500
 3307,2026-12-20 19:35 UTC,9158003702,10-я минута,CIS Battle 5: Group Stage,Zero Tenacity vs 4Pirate,Тотал убийств,Больше 44.5,1.74,3500,выигрыш,2590
 3314,2026-12-20 23:20 UTC,9158357870,15-я минута,EPL Masters IV: Group Stage,MODUS vs Team Spirit Academy,Тотал убийств,Больше 41.5,1.86,3500,выигрыш,3010
-3317,2026-12-21 11:24 UTC,9159079934,10-я минута,CIS Battle 5: Group Stage,Legends Gaming vs MODUS,Тотал убийств,Больше 49.5,1.83,3500,ожидание,
-3318,2026-12-21 11:29 UTC,9159079934,15-я минута,CIS Battle 5: Group Stage,Legends Gaming vs MODUS,Тотал убийств,Больше 42.5,1.85,3500,ожидание,
+3317,2026-12-21 11:24 UTC,9159079934,10-я минута,CIS Battle 5: Group Stage,Legends Gaming vs MODUS,Тотал убийств,Больше 49.5,1.83,3500,проигрыш,-3500
+3318,2026-12-21 11:29 UTC,9159079934,15-я минута,CIS Battle 5: Group Stage,Legends Gaming vs MODUS,Тотал убийств,Больше 42.5,1.85,3500,проигрыш,-3500
+3324,2026-12-21 12:32 UTC,9159197929,10-я минута,CIS Battle 5: Group Stage,Legends Gaming vs MODUS,Тотал убийств,Больше 52.5,1.83,3500,ожидание,
