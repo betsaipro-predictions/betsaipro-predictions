@@ -104,4 +104,4 @@ bet_no,date_utc,match_id,minute,league,teams,market,selection,odds,stake,result,
 3393,2026-12-24 15:55 UTC,9165935939,10-я минута,EPL Masters IV: Playoffs,Yellow Submarine vs LEGION,Тотал убийств,Больше 55.5,1.8,3500,выигрыш,2800
 3398,2026-12-24 19:29 UTC,9166362446,15-я минута,EPL Masters IV: Playoffs,Natus Vincere vs CyberHero,Тотал убийств,Больше 54.5,1.95,3500,выигрыш,3325
 3399,2026-12-24 19:29 UTC,9166362446,15-я минута,EPL Masters IV: Playoffs,Natus Vincere vs CyberHero,Тотал убийств,Больше 56.5,1.82,5000,выигрыш,4100
-3402,2026-12-24 20:41 UTC,9166505901,15-я минута,EPL Masters IV: Playoffs,CyberHero vs Natus Vincere,Тотал убийств,Больше 52.5,1.81,5000,ожидание,
+3402,2026-12-24 20:41 UTC,9166505901,15-я минута,EPL Masters IV: Playoffs,CyberHero vs Natus Vincere,Тотал убийств,Больше 52.5,1.81,5000,проигрыш,-5000
