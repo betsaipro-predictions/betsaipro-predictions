@@ -117,4 +117,4 @@ bet_no,date_utc,match_id,minute,league,teams,market,selection,odds,stake,result,
 3465,2026-12-28 19:29 UTC,9176173930,10-я минута,CIS Battle 5: Playoffs,Zero Tenacity vs Yellow Submarine,Тотал убийств,Больше 40.5,1.76,3500,выигрыш,2660
 3467,2026-12-28 19:34 UTC,9176173930,15-я минута,CIS Battle 5: Playoffs,Zero Tenacity vs Yellow Submarine,Тотал убийств,Больше 44.5,2.19,3500,выигрыш,4165
 3471,2026-12-29 12:26 UTC,9177648978,10-я минута,CIS Battle 5: Playoffs,Legends Gaming vs Zero Tenacity,Тотал убийств,Больше 48.5,1.81,3500,выигрыш,2835
-3476,2026-12-29 13:21 UTC,9177778650,10-я минута,CIS Battle 5: Playoffs,Zero Tenacity vs Legends Gaming,Тотал убийств,Больше 45.5,1.78,3500,ожидание,
+3476,2026-12-29 13:21 UTC,9177778650,10-я минута,CIS Battle 5: Playoffs,Zero Tenacity vs Legends Gaming,Тотал убийств,Больше 45.5,1.78,3500,проигрыш,-3500
